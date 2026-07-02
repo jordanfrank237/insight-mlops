@@ -1,0 +1,13 @@
+text,label
+"payment requests timing out after deploy",application
+"login flow returns 500 for premium users",application
+"api latency spikes when cache is cold",application
+"vpn users cannot resolve internal dns names",network
+"packet loss detected between region gateways",network
+"kubernetes ingress drops websocket traffic",network
+"suspicious admin login from unknown country",security
+"multiple failed ssh attempts on bastion host",security
+"malware alert triggered by endpoint agent",security
+"database connection pool exhausted during peak",application
+"waf blocked repeated sql injection payloads",security
+"bgp route flap causing intermittent reachability",network
